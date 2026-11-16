@@ -1,12 +1,12 @@
-# 포항 관광소비 모델링 상세 문서
+# Pohang Donor Modeling 문서
 
-서울·경기 donor에서 특징을 검토하고, 포항의 기준선·지역별 차이·잔차 보정으로 이어진 연구입니다.
+Donor 특징 진단, 포항 기대소비 기준선과 Bias·Structure 잔차 보정을 다룹니다.
 
-처음 방문했다면 [프로젝트 소개](https://github.com/minsu0011/pohang-donor-modeling/blob/main/README.md)를 먼저 읽고, 설계가 바뀐 이유가 궁금하다면 개발 과정부터 이어서 보세요.
+- [모델과 알고리즘](https://github.com/minsu0011/pohang-donor-modeling/wiki/Model-Evolution)
+- [설계 변경 이력](https://github.com/minsu0011/pohang-donor-modeling/wiki/Development-Journey)
+- [설계 문제와 대응](https://github.com/minsu0011/pohang-donor-modeling/wiki/Bottlenecks-and-Solutions)
+- [평가 설계와 결과](https://github.com/minsu0011/pohang-donor-modeling/wiki/Validation-and-Results)
+- [설치와 실행](https://github.com/minsu0011/pohang-donor-modeling/wiki/How-to-Run)
+- [소스와 출처](https://github.com/minsu0011/pohang-donor-modeling/wiki/References)
 
-- [개발 과정](https://github.com/minsu0011/pohang-donor-modeling/wiki/Development-Journey): 어떤 관찰 때문에 다음 구조로 옮겼는지
-- [모델·알고리즘과 데이터](https://github.com/minsu0011/pohang-donor-modeling/wiki/Model-Evolution): 각 구성의 역할과 경계
-- [병목과 해결](https://github.com/minsu0011/pohang-donor-modeling/wiki/Bottlenecks-and-Solutions): 유지한 접근과 제외한 대안
-- [결과와 검증](https://github.com/minsu0011/pohang-donor-modeling/wiki/Validation-and-Results): 비교 가능한 수치와 남은 한계
-- [실행 안내](https://github.com/minsu0011/pohang-donor-modeling/wiki/How-to-Run): 필요한 입력과 코드 읽기 순서
-- [참고 자료](https://github.com/minsu0011/pohang-donor-modeling/wiki/References)
+[프로젝트 소개](https://github.com/minsu0011/pohang-donor-modeling/blob/main/README.md) · [전체 문서 목록](https://github.com/minsu0011/pohang-donor-modeling/blob/main/docs/README.md)
